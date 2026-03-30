@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "organization": "Tai-Action",
+  "date": "2026-03-31",
+  "abstract": "TAE32G58XX JLink device configuration and troubleshooting guide. Covers Device Support Kit installation, Device.xml authoring, Flash algorithm deployment, and common connection issue diagnosis for Tai-Action Cortex-M4 MCUs."
+}
