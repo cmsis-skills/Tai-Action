@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "organization": "Tai-Action",
+  "date": "2026-03-31",
+  "abstract": "Excel-based hardware pin requirement parser for Tai-Action MCU series. Converts non-standardized customer pin specification Excel documents into strongly-typed validated JSON using Pydantic v2. Covers ADC, HRPWM, Communication (UART/SPI/CAN), Timer, GPIO, and System pin subsystems with embedded image extraction."
+}
